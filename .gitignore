@@ -1,0 +1,32 @@
+```
+# Dependencies
+node_modules/
+.swiftPM/
+.build/
+
+# Build artifacts
+build/
+dist/
+DerivedData/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Swift specific
+.swiftpm/
+```
