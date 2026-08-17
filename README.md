@@ -1,0 +1,2 @@
+# bettermac
+All rights reserved
