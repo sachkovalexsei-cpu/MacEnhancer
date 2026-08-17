@@ -1,0 +1,45 @@
+```
+# Build artifacts
+.build/
+DerivedData/
+*.xcodeproj/swift-package/
+*.build/
+
+# Dependencies
+Packages/
+.package.resolved
+
+# Logs
+*.log
+Logs/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Swift Package Manager
+.swiftpm/
+```
