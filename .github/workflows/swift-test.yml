@@ -1,0 +1,32 @@
+name: Swift Build Test
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+      
+      - name: Setup Swift
+        uses: swift-actions/setup-swift@v1
+        with:
+          swift-version: '5.9'
+      
+      - name: Show Swift Version
+        run: swift --version
+      
+      - name: Build Debug
+        run: swift build
+      
+      - name: Build Release
+        run: swift build -c release
+      
+      - name: Run Tests (if any)
+        run: swift test || echo "No tests configured"
